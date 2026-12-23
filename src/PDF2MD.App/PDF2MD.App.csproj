@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows10.0.19041.0</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.17763.0</SupportedOSPlatformVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <StartupObject>PDF2MD.App.Program</StartupObject>
+    <AssemblyName>PDF2MD</AssemblyName>
+    <RootNamespace>PDF2MD.App</RootNamespace>
+    <ApplicationIcon>Assets\PDF2MD.ico</ApplicationIcon>
+    <Product>PDF2MD</Product>
+    <Version>2.0.0</Version>
+    <AssemblyVersion>2.0.0.0</AssemblyVersion>
+    <FileVersion>2.0.0.0</FileVersion>
+    <Authors>Prof. Dr Márcio Andrei Guimarães</Authors>
+    <Company>Prof. Dr Márcio Andrei Guimarães</Company>
+    <Copyright>© 2026 Prof. Dr Márcio Andrei Guimarães</Copyright>
+    <Description>PDF2MD — Conversor moderno em lote de PDF para Markdown</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PDF2MD.Core\PDF2MD.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\PDF2MD.ico" />
+  </ItemGroup>
+
+</Project>
